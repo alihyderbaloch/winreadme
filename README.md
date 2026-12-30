@@ -1,4 +1,4 @@
-# winreadme
+﻿# winreadme
 
 **Find the commands in your README that break in Windows PowerShell, and get a version that works.**
 
@@ -86,6 +86,7 @@ jobs:
 | `export` | `export KEY=abc` | `$env:KEY = "abc"` |
 | `inline-variable` | `PORT=3000 npm start` | `$env:PORT = "3000"`, then `npm start` |
 | `line-continuation` | A line ending in `\` | One long line |
+| `ln-symlink` | `ln -s source.txt link.txt` | `New-Item -ItemType SymbolicLink -Path link.txt -Target source.txt` |
 | `mkdir-several` | `mkdir -p logs data` | `mkdir logs, data` |
 | `rm-force` | `rm -rf dist` | `Remove-Item -Recurse -Force dist` |
 | `sudo` | `sudo npm install -g app` | PowerShell opened as administrator |
